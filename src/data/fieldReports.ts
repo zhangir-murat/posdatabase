@@ -1,5 +1,6 @@
 import type { Merchant } from "../lib/types";
 import { rooseveltIslandMerchants } from "./rooseveltIsland";
+import { novemberToastReports } from "./novemberToastReports";
 // Real branch-specific reports. Dates and unspecified components remain unknown.
 const additionalReports = [
   {
@@ -681,4 +682,5 @@ const additionalReports = [
 export const fieldReports: Merchant[] = [
   ...rooseveltIslandMerchants,
   ...additionalReports,
+  ...novemberToastReports,
 ];
